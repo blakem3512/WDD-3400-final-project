@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Confetti Cuisine - Questions</title>
+    <link rel="stylesheet" href="/bootstrap.css" />
+    <link rel="stylesheet" href="/confetti_cuisine.css" />
+    <style>
+      /* Visual states for valid and invalid inputs */
+      .field-invalid {
+        border-color: #d9534f !important;
+        background-color: #fdf2f2;
+      }
+
+      .field-valid {
+        border-color: #5cb85c !important;
+        background-color: #f4fbf4;
+      }
+
+      .error-message {
+        color: #c9302c;
+        font-size: 13px;
+        margin-top: 4px;
+        min-height: 18px;
+      }
+
+      .char-counter {
+        font-size: 12px;
+        color: #777;
+        text-align: right;
+        margin-top: 4px;
+      }
+
+      #success-alert {
+        display: none;
+        margin-bottom: 20px;
+      }
+
+      .questions-section {
+        margin-bottom: 40px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Site navigation bar -->
+    <div id="nav">
+      <div class="col-sm nav-align"><h1 id="title">Confetti Cuisine</h1></div>
+      <div class="col-sm nav-align">
+        <a href="/"> <span class="button">Home</span> </a>
+        <a href="/courses.html"> <span class="button">Courses</span> </a>
+        <a href="/contact.html"> <span class="button">Contact</span> </a>
+        <a href="/questions.html"> <span class="button">Questions</span> </a>
+      </div>
+    </div>
+
+    <!-- Main form container -->
+    <div class="container questions-section">
+      <div class="row">
+        <div class="col-sm-12 col-md-8 col-md-offset-2">
+          <h1>Questions</h1>
+          <p>Submit your question below and our team will follow up with you soon.</p>
+
+          <!-- Alert shown once all fields pass validation -->
+          <div id="success-alert" class="alert alert-success" role="alert">
+            <strong>form submitted successfully</strong>
+          </div>
+
+          <form id="questions-form" novalidate>
+            <div class="row">
+              <div class="col-sm-6 form-group">
+                <label for="firstName">First Name</label>
+                <input
+                  type="text"
+                  id="firstName"
+                  name="firstName"
+                  class="form-control"
+                  maxlength="20"
+                  required
+                />
+                <div id="firstName-error" class="error-message"></div>
+              </div>
+
+              <div class="col-sm-6 form-group">
+                <label for="lastName">Last Name</label>
+                <input
+                  type="text"
+                  id="lastName"
+                  name="lastName"
+                  class="form-control"
+                  maxlength="20"
+                  required
+                />
+                <div id="lastName-error" class="error-message"></div>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="col-sm-6 form-group">
+                <label for="phone">Phone Number</label>
+                <input
+                  type="text"
+                  id="phone"
+                  name="phone"
+                  class="form-control"
+                  maxlength="10"
+                  placeholder="1234567890"
+                  required
+                />
+                <div id="phone-error" class="error-message"></div>
+              </div>
+
+              <div class="col-sm-6 form-group">
+                <label for="email">Email Address</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  class="form-control"
+                  placeholder="someone@gmail.com"
+                  required
+                />
+                <div id="email-error" class="error-message"></div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="streetAddress">Street Address</label>
+              <input
+                type="text"
+                id="streetAddress"
+                name="streetAddress"
+                class="form-control"
+                required
+              />
+              <div id="streetAddress-error" class="error-message"></div>
+            </div>
+
+            <div class="row">
+              <div class="col-sm-7 form-group">
+                <label for="city">City</label>
+                <input type="text" id="city" name="city" class="form-control" required />
+                <div id="city-error" class="error-message"></div>
+              </div>
+
+              <div class="col-sm-5 form-group">
+                <label for="state">State</label>
+                <input
+                  type="text"
+                  id="state"
+                  name="state"
+                  class="form-control"
+                  maxlength="2"
+                  placeholder="OH"
+                  required
+                />
+                <div id="state-error" class="error-message"></div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="comments">Comments</label>
+              <textarea
+                id="comments"
+                name="comments"
+                class="form-control"
+                rows="4"
+                maxlength="100"
+                required
+              ></textarea>
+              <div id="comments-counter" class="char-counter">0 / 100 characters</div>
+              <div id="comments-error" class="error-message"></div>
+            </div>
+
+            <button type="submit" id="submit-btn" class="button">submit</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <script src="/confettiCuisine.js"></script>
+  </body>
+</html>
