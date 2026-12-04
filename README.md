@@ -2,7 +2,7 @@
 
 Confetti Cuisine is a Node.js website created for WDD-3400 (JavaScript for Web Developers). The website allows visitors to explore cooking courses, contact the site, and submit questions through a validated form.
 
-## Features
+# Features
 
 - Home page introducing Confetti Cuisine
 - Course offerings page
